@@ -1,5 +1,15 @@
-.inalshies{
-    background-color: #f0f0f0;
-    padding: 20px;
-    border-radius: 5px;
-  }
+.product-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.product-card {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px
+}
